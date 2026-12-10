@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm Prathmesh Panmand
+# 💫 Hi all 👋, I'm Prathmesh Panmand
 **A Passionate Java Developer**
 
 **🎓 BCA-(Science) Student.**
